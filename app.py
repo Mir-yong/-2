@@ -5,7 +5,7 @@ import plotly.graph_objects as ui_3d
 from src.models import run_loading_algorithm
 
 st.set_page_config(page_title="3D 적재 시뮬레이터", layout="wide")
-st.title("📦 3D 컨테이너 적재 최적화 시뮬레이터")
+st.title("🚀 [버전2] 3D 컨테이너 적재 최적화 시뮬레이터 🚀")
 st.subheader("모듈화 디자인 패턴 적용 프로토타입")
 
 # 백엔드 엔진 가동하여 결과 데이터 수신
